@@ -1,0 +1,59 @@
+:root{--vert:#2f8f6f;--doux:#e6f4ee;--rose:#fbe9e4;--ink:#24423a;--gris:#637a73;--fond:#fbfdfc;--ombre:0 14px 35px -18px rgba(36,66,58,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,'Segoe UI',sans-serif;background:var(--fond);color:var(--ink);line-height:1.65}
+a{color:inherit;text-decoration:none}img{max-width:100%}ul{list-style-position:inside}
+.container{max-width:1100px;margin:auto;padding:0 20px}
+.header{position:sticky;top:0;z-index:10;background:#fffffff2;box-shadow:0 1px 10px #0001}
+.nav-wrapper,.logo-section,.nav-menu{display:flex;align-items:center;gap:14px}
+.nav-wrapper{justify-content:space-between;min-height:76px}
+.logo-mark{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--vert);color:#fff}
+.logo-arabic,.logo-french{display:block;font-weight:700;font-size:.9rem}
+.nav-link{padding:6px 14px;border-radius:99px}.nav-link:hover,.nav-link.active{background:var(--doux);color:var(--vert)}
+.menu-btn{display:none;border:0;background:none;font-size:1.6rem}
+.btn,.btn-submit,.tab-btn,.search-btn{display:inline-block;border:0;cursor:pointer;font:600 .95rem system-ui,sans-serif;padding:11px 22px;border-radius:99px;background:var(--vert);color:#fff;transition:.3s}
+.btn:hover,.btn-submit:hover,.tab-btn:hover{transform:translateY(-3px);box-shadow:var(--ombre)}
+.hero,.hero-banner,.contact-hero{background:linear-gradient(120deg,var(--doux),var(--rose));padding:70px 20px;text-align:center}
+.hero-content{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;text-align:left}
+.hero-title{font-size:clamp(1.9rem,4vw,3rem);line-height:1.2;margin-bottom:16px}.hero-subtitle{color:var(--gris);margin-bottom:22px}
+.hero-img,.card-image,.contribution-image{width:100%;border-radius:20px;object-fit:cover}
+section:not(.hero){padding:55px 0}section.hero-banner,section.contact-hero,section.donation-tabs{padding:45px 20px}
+section.donation-tabs{padding:30px 0}
+.section-title{text-align:center;margin-bottom:30px}.section-footer{text-align:center;margin-top:30px}
+.boxes-grid,.contributions-grid,.stats-grid,.beneficiaries-grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.beneficiaries-grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}.beneficiary-image{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%}
+.donation-card,.box-card,.contribution-card,.stat-item,.contact-info,.contact-form-container,.form-container{background:#fff;border-radius:22px;box-shadow:var(--ombre)}
+.donation-card,.box-card,.contribution-card{overflow:hidden;transition:.35s}
+.donation-card:hover,.box-card:hover,.contribution-card:hover,.stat-item:hover{transform:translateY(-8px)}
+.card-content,.box-content,.contribution-content{padding:20px}
+.card-price,.price .amount{font-weight:700;color:var(--vert);margin:12px 0}
+.box-header{background:var(--doux);text-align:center;padding:22px}.box-tag{font-size:.8rem;color:var(--vert)}.arabic-text{font-size:1.5rem}
+.price-info,.beneficiaries span{display:block;margin-bottom:14px}.beneficiaries span{margin:0}
+.stat-item{text-align:center;padding:26px;transition:.35s}.stat-icon{color:var(--vert);font-size:1.7rem}.stat-number{font-size:2rem;font-weight:800}
+.mission-content,.app-content,.contact-container{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.app-buttons,.app-phones,.social-icons,.tabs{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.app-button{display:flex;gap:10px;align-items:center;background:var(--ink);color:#fff;padding:10px 18px;border-radius:14px}
+.phone-mockup{width:150px}.phone-screen{width:100%;height:260px;object-fit:cover;border-radius:22px}
+.tabs{justify-content:center}.tab-btn{background:var(--doux);color:var(--ink)}.tab-btn.active{background:var(--vert);color:#fff}
+.search-input{padding:10px 16px;border:1px solid #cfe3da;border-radius:99px}.pagination{display:none}
+.contact-info,.contact-form-container,.form-container{padding:30px}
+.info-item{display:flex;gap:14px;margin:18px 0}.info-icon,.social-icon{display:grid;place-items:center;width:40px;height:40px;flex-shrink:0;border-radius:50%;background:var(--doux);color:var(--vert)}
+.map-container{height:340px;margin-top:35px;border-radius:22px;overflow:hidden}
+.main-content,.main-container{display:grid;grid-template-columns:1fr 1fr;min-height:80vh}
+.logo-section-main{display:grid;place-items:center;background:var(--vert);color:#fff;text-align:center}.logo-svg{width:200px}
+.form-section{display:grid;place-items:center;padding:35px 20px}.form-container{width:100%;max-width:460px}
+.background-image{width:100%;height:100%;object-fit:cover}
+.form-group{margin:14px 0}.form-label{display:block;font-weight:600;margin-bottom:5px}
+.form-input,.form-textarea,.form-select{width:100%;padding:12px 16px;border:1.5px solid #d5e6de;border-radius:12px;font:inherit;background:#fff}
+.form-input:focus,.form-textarea:focus,.form-select:focus{outline:3px solid #2f8f6f44}
+.radio-group{display:flex;flex-wrap:wrap;gap:16px}.btn-submit{width:100%;margin-top:8px}
+.form-footer,.forgot-password{text-align:center;margin-top:14px}.message{background:var(--rose);padding:12px;border-radius:12px}
+.footer{background:var(--ink);color:#dcebe5;padding:45px 0 20px}.footer-content{display:grid;grid-template-columns:2fr 1fr;gap:35px}
+.footer-bottom{text-align:center;margin-top:30px;font-size:.85rem}
+.donation-card,.box-card,.contribution-card{animation:apparait .7s backwards}
+@keyframes apparait{from{opacity:0;translate:0 30px}}
+@media(max-width:800px){
+.hero-content,.mission-content,.app-content,.contact-container,.main-content,.main-container,.footer-content{grid-template-columns:minmax(0,1fr)}
+.logo-section-main,.background-section{display:none}
+.menu-btn{display:block}.nav-menu{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;background:#fff;padding:18px}.nav-menu.open{display:flex}
+.logo-french{font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

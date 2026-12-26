@@ -1,0 +1,5 @@
+MISE EN LIGNE (hébergeur PHP + MySQL)
+1. Exportez votre base actuelle avec phpMyAdmin et importez-la chez l'hébergeur.
+2. Importez ensuite database.sql : il ajoute la table "messages" (les tables existantes ne sont pas modifiées).
+3. Copiez config/db.example.php en config/db.php et mettez les identifiants de l'hébergeur.
+4. Envoyez tous les fichiers dans htdocs ou public_html.
